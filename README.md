@@ -1,2 +1,2 @@
-# zapy_store12
+ok# zapy_store12
 toko
